@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Javis AI",
+    "slug": "javis-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "javis",
+    "android": {
+      "package": "com.gamax962.javis",
+      "versionCode": 1,
+      "permissions": [
+        "RECORD_AUDIO",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-speech",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Javis to listen to your voice commands.",
+          "speechRecognitionPermission": "Allow Javis to convert your speech into text."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
