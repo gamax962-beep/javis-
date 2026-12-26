@@ -166,7 +166,7 @@ export default function App() {
       <View style={styles.logo}><Text style={styles.logoText}>J</Text></View>
       <View style={{ flex: 1 }}>
         <Text style={styles.brand}>JAVIS <Text style={styles.brandAI}>AI</Text></Text>
-        <Text style={styles.status}><View style={styles.dot} /> PERSONAL ASSISTANT</Text>
+        <View style={styles.statusRow}><View style={styles.dot} /><Text style={styles.status}>PERSONAL ASSISTANT</Text></View>
       </View>
       <TouchableOpacity style={styles.headerButton} onPress={() => setScreen("settings")} accessibilityLabel="Settings">
         <Text style={styles.headerIcon}>⚙</Text>
@@ -276,7 +276,8 @@ const styles = StyleSheet.create({
   logoText: { color: palette.cyan, fontSize: 25, fontWeight: "900" },
   brand: { color: palette.text, fontSize: 19, fontWeight: "900", letterSpacing: 3 },
   brandAI: { color: palette.cyan },
-  status: { color: palette.muted, fontSize: 9, letterSpacing: 1.5, marginTop: 3 },
+  statusRow: { flexDirection: "row", alignItems: "center", gap: 6, marginTop: 3 },
+  status: { color: palette.muted, fontSize: 9, letterSpacing: 1.5 },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: palette.green },
   headerButton: { width: 44, height: 44, alignItems: "center", justifyContent: "center", borderRadius: 14, backgroundColor: palette.panel },
   headerIcon: { color: palette.cyan, fontSize: 22 },
